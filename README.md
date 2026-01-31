@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+[![Mizumi25 profile views](https://u8views.com/api/v1/github/profiles/149881292/views/day-week-month-total-count.svg)](https://u8views.com/github/Mizumi25)
+
 <!--
 **Mizumi25/Mizumi25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
